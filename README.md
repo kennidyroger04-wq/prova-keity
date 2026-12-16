@@ -17,12 +17,13 @@ Essa modalidade usa a publicação tradicional por branch e **não consome GitHu
 
 ## O que está incluído
 
-- **200 questões inéditas com explicação**, 100 de Língua Portuguesa e 100 de Matemática/Raciocínio Lógico. Em auditoria por ASSUNTO, 184 correspondem a tópicos documentados em provas anteriores do IGECS e 16 estão somente no edital (número relativo à classificação dos exercícios autorais, não ao número de questões históricas).
-- Português: 50 questões de compreensão de 10 textos e 50 questões de gramática.
-- Matemática: 100 questões com variações numéricas de 25 tipos de problemas.
+- **224 questões inéditas com explicação**, 112 de Língua Portuguesa e 112 de Matemática/Raciocínio Lógico. São 184 exercícios classificados por temas documentados nas referências e 40 marcados como reforço pelo edital, sem alegação de equivalência à prova.
+- Português: interpretação e gramática, com textos mais longos e prática de fonética, discurso, coesão e colocação pronominal.
+- Matemática: exercícios com distratores de erros de cálculo, tabelas, problemas contextualizados e reforço de tópicos como logaritmos, sistemas e trigonometria.
 - Botão **Foco IGECS** para treinar assuntos documentados; disciplina e assunto, com séries de 10, 20, 40 ou todas as questões. Inclui opção para estudar somente os assuntos com evidência histórica, ou todo o edital.
 - Simulado cronometrado: **40 questões** (20 de Português e 20 de Matemática), com **3 horas**.
-- Resultado de 0 a 100 pontos, gabarito e explicações ao final.
+- Resultado de 0 a 100 pontos, com correção de todas as questões disponível ao final e no último simulado. As 24 novas têm justificativa de cada alternativa.
+- Retomada no mesmo navegador após fechar ou recarregar. Volte ao início e use **Continuar simulado**. O cronômetro segue correndo enquanto a página está fechada. A versão anterior não gravava simulados em andamento, mas o histórico permanece.
 - Página de **Fontes verificadas** com links para provas reais e **20 links com minutagem** para as questões 21 a 40 de Matemática de Barueri 2024 corrigidas em vídeo.
 - Revisão dos erros, favoritos, percentual de acertos e histórico do último simulado.
 - Interface para telas pequenas, botões grandes e sem cadastro ou anúncios.
@@ -44,7 +45,7 @@ Exercícios complementares em tópicos sem ocorrência histórica verificada na 
 
 O **Anexo II, páginas 27 e 28**, do edital de Tapiraí 003/2026 prevê **somente** 20 questões de Português e 20 de Matemática/Raciocínio Lógico. O edital não prevê a disciplina de Conhecimentos Específicos de Saúde para essa prova objetiva. Eventuais retificações futuras devem ser acompanhadas em https://www.igecs.org.br/.
 
-**Estas 200 questões são exercícios autorais/inéditos de treinamento; não são cópias de provas anteriores nem são material oficial ou homologado pela banca IGECS.** A seleção de temas é didática, não uma frequência estatística oficial da banca.
+**Estas 224 questões são exercícios autorais/inéditos de treinamento; não são cópias de provas anteriores nem são material oficial ou homologado pela banca IGECS.** A seleção de temas é didática, não uma frequência estatística oficial da banca.
 
 ## Privacidade
 
@@ -54,7 +55,11 @@ A aplicação não tem conta, login, servidor de dados ou coleta de informaçõe
 
 - `index.html`: estrutura inicial.
 - `styles.css`: layout responsivo.
-- `questoes.js`: 200 itens, alternativas e explicações.
+- `questoes.js`: 224 itens, alternativas e explicações.
 - `app.js`: navegação, treinos, simulado e salvamento local.
 
-O banco foi validado em Node.js: sintaxe correta, 200 questões, 100 por disciplina, quatro alternativas e resposta definida em todas elas. Não é necessário instalar dependências para executar o site.
+O banco foi validado em Node.js: sintaxe correta, 224 questões, 112 por disciplina, quatro alternativas e resposta definida em todas elas. Não é necessário instalar dependências para executar o site.
+
+## Testes
+
+Execute `node --test validar-prova.cjs` para testar banco, seleção, retomar/expirar simulado e revisão. O banco é autoral e não pretende cobrir todas as subdivisões do Anexo II nem prever a dificuldade da prova.
